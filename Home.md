@@ -1,4 +1,5 @@
 # Welcome to the ReK wiki!
+**ReK**の細かい仕様などを掲載予定です。
 
 ## ダウンロード(Clone)方法
 ```bash
