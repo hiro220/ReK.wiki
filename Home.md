@@ -13,5 +13,5 @@ $ git clone https://github.com/hiroki-inoue-git/ReK
 
 ## 実行
 ```bash
-$ shooting.py
+$ python shooting.py
 ```
