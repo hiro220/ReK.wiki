@@ -25,7 +25,7 @@ $ python shooting.py
 
 <details><summary>1.0.1</summary><div>
 
-装備情報の追加
-Gunを初期装備の銃にするとともに、Gunの`own`情報を1にセットする。
+- 装備情報の追加
+- Gunを初期装備の銃にするとともに、Gunの`own`情報を1にセットする。
 
 </div></details>
