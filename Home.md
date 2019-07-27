@@ -15,3 +15,11 @@ $ git clone https://github.com/hiroki-inoue-git/ReK
 ```bash
 $ python shooting.py
 ```
+
+## version情報
+- 1.0.0
+データベーステーブル作成時のバージョン
+
+- 1.0.1
+装備情報の追加
+Gunを初期装備の銃にするとともに、Gunの`own`情報を1にセットする。
