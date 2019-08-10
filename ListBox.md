@@ -21,6 +21,24 @@ from listbox import ListBox
 |target|このリストボックスがキー入力を受け付けるか|False|
 |font_size|表示するテキストのフォントサイズ|20|
 
+## メソッド一覧
+- `draw(scroll=True)`
+
+- `process(event)`
+
+- `get_list()`
+リストボックスに保持されているテキスト要素をリストとして返却する。
+
+- `set_selectable(selectable_list)`
+
+- `set_color(id_list, color)`
+  - `id_list` : 要素のidのリスト
+  - `color` : 色情報
+`id_list`で指定した要素の色を`color`に設定する。
+
+- `color_reset()`
+設定した色を、選択可能な要素は黒、選択不可な要素は灰色に初期化する。
+
 ## 要素を追加する
 コード実行中に、インスタンス作成時に指定していない要素をリストボックスに追加したいとき、以下のように実行することで要素が増える。
 ```python
@@ -35,4 +53,9 @@ listbox += ["addition"]
 # 要素の追加
 listbox += ["add", "last"]
 # ["test", "sample", "addition", "add", "last"]
+```
+
+## このリストボックスにキー入力を受け付ける
+```python
+listbox()
 ```
