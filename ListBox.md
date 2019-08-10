@@ -99,3 +99,8 @@ listbox += ["add", "last"]
 ```python
 listbox()
 ```
+
+## 要素の数を求める
+```python
+size = len(listbox)
+```
