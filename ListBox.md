@@ -2,10 +2,32 @@
 
 ![listbox](image/listbox.png)
 
-## import 
-ListBoxを使うためにはインポートが必要
+## 基本的な実装方法 
 ```python
+import pygame
+from pygame.locals import *
+import sys
 from listbox import ListBox
+
+pygame.init()
+screen = pygame.display.set_mode((500, 300))
+
+listbox = ListBox(screen, 100, 50, 300, 200, ["data1", "data2", "data3"])
+
+while True:
+    screen.fill((0,0,0))
+
+    # リストボックスにキー入力を許可する
+    listbox()
+    for event in pygame.event.get():
+        # リストボックスの処理
+        listbox.process(event)
+        if event.type == QUIT:
+            pygame.quit()
+            sys.exit()
+    # リストボックスの描画
+    listbox.draw()
+    pygame.display.update()
 ```
 
 ## コンストラクタの引数
