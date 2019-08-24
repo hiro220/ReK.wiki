@@ -4,14 +4,14 @@
 - [セーブデータ](セーブデータ)
 
 
-- <details><summary>ステージ関連</summary>
+- <details><summary>ステージ関連 (2)</summary>
 
   - [Stageクラスでの処理方法](ステージ)
   - [Stageの作成方法](ステージの作成)
 
 </details>
 
-- <details><summary>作成されたクラスの使い方</summary>
+- <details><summary>作成されたクラスの使い方 (4)</summary>
 
   - [タイマー類](タイマー類について)
   - [リストボックス](ListBox)
@@ -20,7 +20,7 @@
   
 </details>
 
-- <details><summary>メモ</summary>
+- <details><summary>メモ (2)</summary>
 
   - [作成メモ](メモ)
   - [無敵時間に関係する不具合](無敵時間とシールドについて)
