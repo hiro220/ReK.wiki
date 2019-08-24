@@ -34,3 +34,9 @@ while True:
 ```python
 PopupWindow(screen, text="This is PopupWindow's sample.", title="PopupWindow's test", buttons=["All right", "Pardon?"])
 ```
+
+## メソッド一覧
+
+- `loop()`
+
+返り値はボタンの添字。いずれかのボタンが選択されるまでループする。
