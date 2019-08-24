@@ -32,7 +32,7 @@ while True:
 
 画像におけるそれぞれの値
 ```python
-PopupWindow(screen, text="This is PopupWindow's sample.", title="PopupWindow's test", buttons=["All right", "Pardon?"])
+PopupWindow(screen, text="This is PopupWindow's sample.", buttons=["All right", "Pardon?"], target=1, title="PopupWindow's test")
 ```
 
 ## メソッド一覧
