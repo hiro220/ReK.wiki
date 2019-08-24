@@ -6,7 +6,7 @@
 
 - <details><summary>ステージ関連 (2)</summary>
 
-  - [Stageクラスでの処理方法](ステージ)
+  - [Stageクラスでの処理](ステージ)
   - [Stageの作成方法](ステージの作成)
 
 </details>
