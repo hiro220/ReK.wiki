@@ -11,6 +11,8 @@ $ git clone https://github.com/hiroki-inoue-git/ReK
 - python 3.7.3
 - pygame 1.9.6
 
+＊ macOSでは正常に動かないことがあります。
+
 ## 実行
 ```bash
 $ python shooting.py
