@@ -4,7 +4,7 @@
 - [セーブデータ](セーブデータ)
 
 
-- <details><summary>ステージ関連 (2)</summary>
+- <details><summary>ステージ関連 (3)</summary>
 
   - [Stageクラスでの処理](ステージ)
   - [Stageの作成方法](ステージの作成)
